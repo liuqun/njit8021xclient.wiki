@@ -1,1 +1,91 @@
-Welcome to the njit8021xclient wiki!
+==  项目简介 ==
+本项目旨在解决使用Linux操作系统登陆华为802.1X校园网络的问题，已经实现的特性包括：
+
+*兼容iNode V2.40-F0335，支持华为客户端版本号加密认证
+
+*允许用户名中存在短横线等特殊字符
+
+*自动刷新IP地址
+
+*掉线后自动重连
+
+*软件免安装，解压到任意目录即可运行，在Ubuntu 8.10、8.04、Debian 5.0、Fedora 9下测试通过，无需安装额外的动态链接库
+
+*Source Code Published Under Protection of GPL
+
+== 最新版本下载 ==
+南京工程学院802.1X客户端项目发布页面免费提供最新版本下载（含源代码），欢迎协助我们进行测试！
+http://gforge.osdn.net.cn/projects/njit8021xclient
+
+文件链接：
+
+http://gforge.osdn.net.cn/frs/download.php/524/njit8021xclient-DailyUpdate20090509.zip
+（更新于2009年5月9日星期六）
+
+目前客户端程序在以下学校运行良好：
+
+    南京工程学院、中南财经政法大学、华北电力大学、广东工业大学、长安大学、 湖南大学
+    感谢网友热心反馈！
+    客户端运行成功的朋友可以到校园网802.1X客户端开发小组的讨论版登记一下，网址如下：
+    http://groups.google.com/group/njit8021xclient/browse_thread/thread/714de44cecc4e4a9?hl=zh-CN
+
+
+== 项目主页 ==
+#'''南京工程学院802.1X客户端项目发布页面'''（CSDN开源大本营GForge平台）：http://gforge.osdn.net.cn/projects/njit8021xclient
+
+#'''南京工程学院802.1X客户端项目镜像页面'''（GitHub.com）：http://github.com/liuqun/njit8021xclient/ <br />支持在线查看源代码更新日志：http://github.com/liuqun/njit8021xclient/commits/master/
+
+== BBS/Email/QQ ==
+通过以下方式可以与开发小组取得联系：
+
+#'''通过网页访问开发小组的讨论板'''：<br />位于groups.google.com的开发小组讨论板： http://groups.google.com/group/njit8021xclient?hl=zh-CN
+
+#'''发送Email到开发小组的公共邮箱'''：<br />校园网802.1X客户端开发小组公共邮箱：[mailto:njit8021xclient@googlegroups.com njit8021xclient@googlegroups.com]
+
+#'''QQ群''' (感谢jack235)：<br />802.1X客户端交流：86079951
+
+== 开发团队 ==
+[[南京工程学院]]：
+
+*[mailto:liuqun68@gmail.com 刘群]([[阿群的站内Wiki页面|User:Liuqun67]])
+
+*[mailto:njzhaoguobin@163.com 赵国彬]
+
+*[mailto:sos_21tc@tom.com 谈成]
+
+*[mailto:gaoke0820@163.com 高可]
+
+[[广东工业大学]]：
+
+*[mailto:wfhwfh@gmail.com wfhwfh]
+
+*[mailto:860181417@qq.com jack235]
+
+*[mailto:opirus@21cn.com opirus]
+
+*[mailto:mooooscar@gmail.com Oscar Tang]
+
+[[中南财经政法大学]]：
+
+*[mailto:lamborrari@163.com lamborrari]
+
+== 致谢 ==
+
+感谢编写兼容客户端的先驱者们！他们是真正的英雄！
+
+*[[南京理工大学]]：[mailto:aganno2@163.com AGanNo2]、 throqq
+
+*[[中国海洋大学]]：[mailto:asklux@gmail.com lfc]
+
+*[[湖南大学]]：[mailto:sunmingming@sourceforge.com 孙明明]
+
+*[[南京工程学院]]：[mailto:jcxc@163.com 俊采星驰]
+
+
+再次感谢开发团队全体成员以及所有热心参与测试的朋友们！
+
+== Wiki链接 ==
+
+*'''南京工程学院802.1X客户端Wiki文档主页面'''：http://wiki.ubuntu.org.cn/南京工程学院802.1X客户端
+
+*'''镜像页面'''（GitHub.com）： http://wiki.github.com/liuqun/njit8021xclient
