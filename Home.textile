@@ -9,36 +9,29 @@
 
 *掉线后自动重连
 
-*软件免安装，解压到任意目录即可运行，在Ubuntu 8.10、8.04、Debian 5.0、Fedora 9下测试通过，无需安装额外的动态链接库
+*软件免安装，解压到任意目录即可运行，无需安装额外的动态链接库
 
 *Source Code Published Under Protection of GPL
 
 == 最新版本下载 ==
-南京工程学院802.1X客户端项目发布页面免费提供最新版本下载（含源代码），欢迎协助我们进行测试！
-http://gforge.osdn.net.cn/projects/njit8021xclient
-
-文件链接：
-
-http://gforge.osdn.net.cn/frs/download.php/524/njit8021xclient-DailyUpdate20090509.zip
-（更新于2009年5月9日星期六）
+南京工程学院802.1X客户端项目发布页面免费提供最新版本（源代码）下载，欢迎协助我们进行测试！
+https://github.com/liuqun/njit8021xclient/downloads
 
 目前客户端程序在以下学校运行良好：
 
     南京工程学院、中南财经政法大学、华北电力大学、广东工业大学、长安大学、 湖南大学
     感谢网友热心反馈！
     客户端运行成功的朋友可以到校园网802.1X客户端开发小组的讨论版登记一下，网址如下：
-    http://groups.google.com/group/njit8021xclient/browse_thread/thread/714de44cecc4e4a9?hl=zh-CN
+    http://groups.google.com/group/njit8021xclient/browse_thread/thread/714de44cecc4e4a9
 
 
 == 项目主页 ==
-#'''南京工程学院802.1X客户端项目发布页面'''（CSDN开源大本营GForge平台）：http://gforge.osdn.net.cn/projects/njit8021xclient
-
-#'''南京工程学院802.1X客户端项目镜像页面'''（GitHub.com）：http://github.com/liuqun/njit8021xclient/ <br />支持在线查看源代码更新日志：http://github.com/liuqun/njit8021xclient/commits/master/
+#'''南京工程学院802.1X客户端项目发布页面'''（GitHub.com）：http://github.com/liuqun/njit8021xclient/ <br />支持在线查看源代码更新日志：http://github.com/liuqun/njit8021xclient/commits/master/
 
 == BBS/Email/QQ ==
 通过以下方式可以与开发小组取得联系：
 
-#'''通过网页访问开发小组的讨论板'''：<br />位于groups.google.com的开发小组讨论板： http://groups.google.com/group/njit8021xclient?hl=zh-CN
+#'''通过网页访问开发小组的讨论板'''：<br />位于groups.google.com的开发小组讨论板： http://groups.google.com/group/njit8021xclient
 
 #'''发送Email到开发小组的公共邮箱'''：<br />校园网802.1X客户端开发小组公共邮箱：[mailto:njit8021xclient@googlegroups.com njit8021xclient@googlegroups.com]
 
