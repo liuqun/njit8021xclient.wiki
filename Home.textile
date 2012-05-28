@@ -6,7 +6,6 @@ h2.  项目简介
 * 允许用户名中存在短横线等特殊字符
 * 自动刷新IP地址
 * 掉线后自动重连
-* 软件免安装，解压到任意目录即可运行，无需安装额外的动态链接库
 * Source Code Published Under Protection of GPL
 
 h2. 最新版本下载
