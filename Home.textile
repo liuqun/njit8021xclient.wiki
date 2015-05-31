@@ -14,7 +14,7 @@ h2. 最新版本下载
 "https://github.com/liuqun/njit8021xclient/downloads":https://github.com/liuqun/njit8021xclient/downloads
 
 目前客户端程序在以下学校运行良好：
-南京工程学院、中南财经政法大学、华北电力大学、广东工业大学、长安大学、 湖南大学
+南京工程学院、中南财经政法大学、华北电力大学、广东工业大学、长安大学、 湖南大学、泰山医学院
 华北电力大学所用版本(iNode 3.60-E6208)特制版请见此：
 "http://vrqq3118.blog.163.com/blog/static/133477400201211693519572/":http://vrqq3118.blog.163.com/blog/static/133477400201211693519572/
 该版本对一部分使用3.60 E6208的学校兼容
